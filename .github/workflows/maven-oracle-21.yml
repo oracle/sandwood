@@ -1,7 +1,7 @@
 # This workflow will build a Java project with Maven, and cache/restore any dependencies to improve the workflow execution time
 # For more information see: https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-maven
 
-# This version uses the Oracle setup script to run with a specified version of Java 17.
+# This version uses the Oracle setup script to run with a specified version of Java 21.
 
 name: Java CI with Maven (Oracle)
 
@@ -15,7 +15,7 @@ permissions: {}
 
 jobs:
   test:
-    name: Test on java-version 17 and os ${{ matrix.os }}
+    name: Test on java-version 21 and os ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -29,8 +29,8 @@ jobs:
         uses: oracle-actions/setup-java@fff43251af9936a0e6a4d5d0946e14f1680e9b6b # v1.5.0
         with:
           website: oracle.com
-          release: 17
-          version: 17.0.12
+          release: 21
+          version: 21.0.13.1
 
       - name: Build with Maven
         run: |
