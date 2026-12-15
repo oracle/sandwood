@@ -30,7 +30,7 @@ jobs:
         with:
           website: oracle.com
           release: 21
-          version: 21.0.13.1
+          version: latest
 
       - name: Build with Maven
         run: |
